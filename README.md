@@ -109,7 +109,7 @@ DEFAULT_SAVE_VISUALIZATION_SAMPLES = True
 DEFAULT_NUM_VISUALIZATION_SAMPLES = 8
 ```
 
-## 7. Train and evaluate
+## 4. Train and evaluate
 
 Set `DEFAULT_DATASET` and `DEFAULT_MODE` in `Configs.py`, then run:
 
