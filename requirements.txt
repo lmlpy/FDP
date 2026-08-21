@@ -1,0 +1,17 @@
+# Install torch and torchvision separately for the desired CUDA runtime.
+adeval>=1.1.0
+einops
+imgaug==0.4.0
+matplotlib
+numpy<2
+opencv-python
+pandas
+Pillow
+safetensors
+scikit-learn
+scipy
+thop
+timm>=1.0.20,<1.1
+torchmetrics
+tqdm
+transformers
