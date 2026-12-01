@@ -1,6 +1,6 @@
 # Fast Dynamic Prototypes (FDP)
 
-PyTorch implementation of **Fast Dynamic Prototypes for Unsupervised Anomaly Detection and Localization** (ECCV 2026).
+PyTorch implementation of [**Fast Dynamic Prototypes for Unsupervised Anomaly Detection and Localization**](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1084.pdf) (ECCV 2026).
 
 ## 1. Environment
 
